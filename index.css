@@ -1,0 +1,22 @@
+.error {
+    color: red;  
+}
+.navbar1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+body.dark_theme{
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+}
+.light_theme{
+    background-color: white;
+    color: black;
+    min-height: 100vh;
+}
+.main{
+    display: flex;
+    justify-content: center;
+}
